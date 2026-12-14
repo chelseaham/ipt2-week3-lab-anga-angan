@@ -40,4 +40,3 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <label for="body">Body</label><textarea id="body" name="body" rows="6" required><?= h($postBody) ?></textarea>
 <label for="userId">User</label><select id="userId" name="userId" required><?php foreach ($users as $user): $id = (int) ($user['id'] ?? 0); ?><option value="<?= $id ?>" <?= $selectedUser === $id ? 'selected' : '' ?>><?= $id ?> - <?= h($user['name'] ?? 'User') ?></option><?php endforeach; ?></select>
 <button type="submit">Send post</button></form></body></html>
-
